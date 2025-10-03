@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 500px;
+}
+
+.container h1{
+    text-align: center;
+    margin-bottom: 20px;
+    color: #13f95f;
+}
+
+.input-container{
+    display: flex;
+    margin-bottom: 20px;
+    gap: 10px;
+    flex-direction: column;
+}
+
+input{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    width: 100%;
+    color: #373737;
+}
+
+input:focus{
+    border-color: #13f95f;
+    outline: none;
+}
+
+input:hover{
+    border-color: #13f95f;
+}
+
+button{
+    padding: 10px;
+    background: #0bad41;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s ease;
+}
+
+button:hover{
+    background: #0a9639;
+}
+
+#bookmark-list{
+    list-style: none;
+    max-height: 400px;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+#bookmark-list li{
+    background: #f9f9f9;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#bookmark-list a {
+  color: #2ecc71;
+  text-decoration: none;
+}
+
+#bookmark-list button {
+  background-color: #e74c3c;
+  padding: 5px 10px;
+}
+
+#bookmark-list button:hover {
+  background-color: #c0392b;
+}
+
+/* Scrollbar styling */
+.bookmark-list::-webkit-scrollbar{
+    width: 8px;
+}
+.bookmark-list::-webkit-scrollbar-thumb{
+    background: #ccc;
+    border-radius: 4px;
+}
+.bookmark-list::-webkit-scrollbar-thumb:hover{
+    background: #bbb;
+}

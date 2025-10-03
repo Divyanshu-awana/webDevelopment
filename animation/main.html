@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .ball {
+            width: 121px;
+            height: 121px;
+            background-color: red;
+            border-radius: 70px;
+            position: absolute;
+            animation: bounce_X 3s linear infinite, bounce_y 1s ease-out infinite alternate;
+            bottom: 0;
+            left: 0;
+        }
+
+         .bg {
+            position: relative;
+            width: 80vw;
+            height: 80vh;
+            background-color: aqua;
+        }
+
+
+        @keyframes bounce_X {
+            from {
+                left: 0;
+            }
+            to {
+                left: 100%;
+            }
+        }
+
+        @keyframes bounce_y {
+            from {
+               bottom: 0;
+            }
+            to {
+                bottom: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bg">
+        <div class="ball"></div>
+    </div>
+</body>
+
+</html>
