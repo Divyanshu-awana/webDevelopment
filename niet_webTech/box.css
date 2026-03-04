@@ -1,0 +1,36 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45vw;
+    height: 20vh;
+    margin: 10px;
+}
+
+.top-left{
+    border: 2px solid;
+    /* background-color: ; */
+    border-radius:10px;
+}
+.top-right{
+    border: 2px dashed;
+    border-radius:10px;
+}
+.bottom-left{
+    border-radius: 75px;
+    border: 2px solid;
+}
+.bottom-right{
+    background-color: antiquewhite;
+    border-radius:10px;
+}

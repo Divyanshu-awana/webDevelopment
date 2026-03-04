@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //let a = 25;
+        //console.log(--a);
+        //console.log(++a);
+        //console.log(a--);
+        //console.log(a++);
+
+        //let a = 5;
+        //let b = a++ + --a + a-- + a++;
+        //console.log(b)
+        //console.log(a)
+
+        //let a = 5; let b = 6;
+        //if(5!=="5" || 7 !=7 || false){
+        //    console.log(a++);
+        //    console.log(b--);
+        //}
+        //else{
+        //    console.log(--a);
+        //    console.log(--b);
+        //}
+        //for(let i=0; i<20; i++){
+        //    if(i%2!==0){
+        //        console.log(i)
+        //    }
+        //}
+
+        //let isPrime = false
+        //for(let i=2; i<100; i++){
+        //    for(let j = 2; j<=i; j++){
+        //        if(i%j===0 && i!==j){
+        //            isPrime = false
+        //            break;
+        //        }
+        //        else{
+        //            isPrime = true
+        //        }
+        //    }
+        //    if(isPrime){
+        //        document.write(i, ",\n")
+        //    }
+        //}
+
+        //let num = prompt("Enter the number");
+        //n = parseInt(num);
+        //let sum = 0;
+        //for (let i = 0; i < num.length; i++) {
+        //    sum += n % 10;
+        //    n=Math.floor(n/10);
+        //}
+        //document.write(sum)
+
+        //let n1 = parseInt(prompt("Enter 1st Number"));
+        //let n2 = parseInt(prompt("Enter 2nd Number"));
+        //let n3 = parseInt(prompt("Enter 3rd Number"));
+        //let max = (n1 > n2) ? (n1 > n3 ? n1 : n3) : (n2 > n3 ? n2 : n3);
+        //console.log(max)
+
+        let n1 = parseInt(prompt("Enter 1st side"));
+        let n2 = parseInt(prompt("Enter 2nd side"));
+        let n3 = parseInt(prompt("Enter 3rd side"));
+
+        s1 = n1 + n2;
+        s2 = n2 + n3;
+        s3 = n1 + n3;
+
+        if (s1 > n3 && s2 > n1 && s3 > n2) {
+            document.write("Triangle can be made <br>")
+            if (n1 === n2 && n2 === n3 && n1 === n3) {
+                document.write("It is a eq triangle");
+            } else if ((n1 === n2) || (n2 === n3) || (n1 === n3)) {
+                document.write("It is a isosceles triangle");
+            } else {
+                document.write("It is a Scalene triangle");
+            }
+        }
+        else {
+            document.write("Triangle cannot.0 be made")
+        }
+
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            display: flex;
+        }
+
+        .box {
+            border: 2px solid black;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 30vh;
+            width: 60vh;
+            margin: 5px;
+        }
+
+        .top {
+            position: static;
+        }
+
+        .left {
+            position: relative;
+            left: 0;
+        }
+
+        .bottom {
+            position: absolute;
+            bottom: 0;
+        }
+
+        .right {
+            position: fixed;
+            right: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="top box"> Box-1</div>
+        <div class="left box"> Box-2</div>
+        <div class="bottom box"> Box-3</div>
+        <div class="right box"> Box-4</div>
+    </div>
+</body>
+
+</html>
